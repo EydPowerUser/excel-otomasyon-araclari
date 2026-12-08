@@ -3,8 +3,8 @@ param([string]$File, [string]$Out, [string]$Sheets = "", [string]$Actions = "", 
 # Gerçek Excel'de aç (CorruptLoad varsayılanı = 0 → onarım gerekirse Open hata verir), tam hesapla,
 # istenen sayfaların formül değerlerini ve tüm sayfaların hata sayılarını JSON'a yaz. Kaydetmeden kapatır.
 $ErrorActionPreference = "Stop"
-# Excel göreli yolu kendi klasörüne göre arar; tam yola çevir
-$File = (Resolve-Path -LiteralPath $File).Path
+# Excel göreli yolu kendi klasörüne göre arar; dosya varsa tam yola çevir (yoksa hata aşağıda JSON'a yazılır)
+if ($File -and (Test-Path -LiteralPath $File)) { $File = (Resolve-Path -LiteralPath $File).Path }
 function Invoke-Void([scriptblock]$sb) {       # yalnız değer döndürmeyen çağrılar (Excel meşgulse yinele)
     for ($k = 0; $k -lt 240; $k++) {
         try { [void](& $sb); return }
