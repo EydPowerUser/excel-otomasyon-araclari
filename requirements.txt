@@ -1,0 +1,5 @@
+# Python 3.10 veya üstü (paket Python 3.14 ile sınandı)
+# Kurulum:  python -m pip install -r requirements.txt
+openpyxl>=3.1      # sınanan: 3.1.5
+pandas>=2.0        # sınanan: 3.0.5
+numpy>=1.24        # sınanan: 2.5.3

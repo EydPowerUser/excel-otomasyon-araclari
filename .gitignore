@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.bak
+~$*
+*.xlsm
+*.docx
+*.pptx
+*.pdf
+*.png
+*.jpg
+# ornekler/ altindaki iki sentetik kitap disinda Excel dosyasi alinmaz
+*.xlsx
+!ornekler/ornek_envanter.xlsx
+!ornekler/ornek_envanter_motor_ciktisi.xlsx
+deneme.*
