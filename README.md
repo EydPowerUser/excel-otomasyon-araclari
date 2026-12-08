@@ -71,4 +71,4 @@ denediğinizi ve dosyanın onarımsız açıldığını belirtin.
 
 ## Lisans ve yazar
 
-MIT lisansı; ayrıntı `LICENSE` dosyasındadır. Yazan: Emre Yasin Dündar.
+MIT lisansı; ayrıntı `LICENSE` dosyasındadır. Yazan: Emre Yasin Dündar ([emreyasin.com](https://emreyasin.com)).
