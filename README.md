@@ -2,6 +2,10 @@
   <img src="docs/banner.jpg" alt="Excel Otomasyon Araçları" width="860">
 </p>
 
+<p align="center">
+  <b>Türkçe</b> · <a href="README.en.md">English</a> · <a href="README.zh-CN.md">简体中文</a>
+</p>
+
 # Excel otomasyon araçları
 
 [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-2e7d32.svg)](LICENSE)
@@ -12,11 +16,6 @@
 Excel kitaplarına içindekileri bozmadan yazan, sonucu gerçek Excel'de doğrulayan ve VBA modüllerini
 güvenle yöneten küçük araçlar. Her biri gerçek bir işte, gerçek bir hatadan sonra yazıldı ve tek bir
 sorunu çözer.
-
-> English: small tools for writing to Excel workbooks without destroying what is already in them
-> (shapes, pivot tables, charts, external links), verifying the result in real Excel, and handling VBA
-> modules safely. Comments and messages are in Turkish. The verification scripts need Windows and
-> desktop Excel.
 
 ## Sorun
 
