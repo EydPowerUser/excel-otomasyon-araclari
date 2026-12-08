@@ -13,3 +13,6 @@ __pycache__/
 !ornekler/ornek_envanter.xlsx
 !ornekler/ornek_envanter_motor_ciktisi.xlsx
 deneme.*
+*.jpeg
+# README afisi
+!docs/banner.jpg
